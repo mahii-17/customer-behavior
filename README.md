@@ -72,7 +72,7 @@ Built an interactive dashboard showing:
 * Sales by age group
 * Subscription insights
 * Shipping comparison
-
+![Shopping Behavior Screenshot](cutomer%20shopping%20behavior%20ss.png)
 ---
 
 ## 📈 Key Results
